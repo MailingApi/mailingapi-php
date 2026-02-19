@@ -1,0 +1,55 @@
+{
+    "name": "mailingapi/mailingapi-php",
+    "description": "Official PHP SDK for MailingAPI - Email sending and management",
+    "version": "1.0.0",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "mailingapi",
+        "email",
+        "transactional-email",
+        "email-api",
+        "sdk"
+    ],
+    "authors": [
+        {
+            "name": "MailingAPI",
+            "email": "support@mailingapi.com"
+        }
+    ],
+    "homepage": "https://mailingapi.com",
+    "support": {
+        "docs": "https://docs.mailingapi.com",
+        "issues": "https://github.com/mailingapi/mailingapi-php/issues"
+    },
+    "require": {
+        "php": ">=8.1",
+        "guzzlehttp/guzzle": "^7.5",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "phpstan/phpstan": "^1.10",
+        "squizlabs/php_codesniffer": "^3.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "MailingAPI\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MailingAPI\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "phpstan": "phpstan analyse src -l 8",
+        "cs": "phpcs src tests --standard=PSR12",
+        "cs-fix": "phpcbf src tests --standard=PSR12"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
